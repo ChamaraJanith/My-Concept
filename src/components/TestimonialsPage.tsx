@@ -50,7 +50,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'European Marvels (12D 11N)',
       rating: 5,
       comment: 'Our 12-day European holiday with Nationwide was simply flawless. Paris Eiffel Tower, the Swiss Alps Titlis snow point, Lake Como, and Venice Gondola ride were breathtaking. Their visa documentation support for Schengen was 100% thorough. Highly recommended!',
-      avatar: '/images/testimonials/customer-couple.jpg',
+      avatar: '/images/testimonials/dr-rohan-dilani.png',
       travelMonth: 'September 2026'
     },
     {
@@ -60,7 +60,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Bali Romance & Nusa Penida (5D 4N)',
       rating: 5,
       comment: 'We booked our honeymoon package to Bali through Nationwide.lk. From candlelit dinners on Jimbaran beach to private pool villas and speedboat transfers to Nusa Penida, everything was organized to perfection. Thank you for making our honeymoon so memorable!',
-      avatar: '/images/testimonials/customer-couple.jpg',
+      avatar: '/images/testimonials/ashan-chamodi.jpg',
       travelMonth: 'October 2026'
     },
     {
@@ -70,7 +70,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Dubai & Abu Dhabi Ferrari World (5D 4N)',
       rating: 5,
       comment: 'Traveling with two young kids and elderly parents can be stressful, but Nationwide made it effortless. The 4x4 desert safari BBQ, Burj Khalifa 124th floor visit, and Ferrari World tickets were seamless. Outstanding chauffeur and 24/7 WhatsApp care.',
-      avatar: '/images/testimonials/customer-man.jpg',
+      avatar: '/images/testimonials/nalinda-perera.png',
       travelMonth: 'August 2026'
     },
     {
@@ -80,7 +80,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Kashmir Paradise & Dal Lake Houseboat',
       rating: 5,
       comment: 'Kashmir was on our bucket list for years. The deluxe houseboat on Dal Lake and the Gulmarg Gondola snow ride felt like heaven. The hot home-cooked meals and warm hospitality arranged by Nationwide made us feel completely safe and pampered.',
-      avatar: '/images/testimonials/customer-woman.jpg',
+      avatar: '/images/testimonials/kumudu-suren.jpg',
       travelMonth: 'July 2026'
     },
     {
@@ -90,7 +90,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Vietnam: Da Nang & Halong Bay (MICE)',
       rating: 5,
       comment: 'Nationwide managed our annual corporate incentive tour for 24 managers to Vietnam. Halong Bay cruise, Ba Na Hills Golden Hand bridge, and private gala dinner arrangements were world class. The tax invoicing and coordination were top notch.',
-      avatar: '/images/testimonials/customer-man.jpg',
+      avatar: '/images/testimonials/hiran-fernando.png',
       travelMonth: 'September 2026'
     },
     {
@@ -100,7 +100,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Sacred Dambadiva Pilgrimage (10D 9N)',
       rating: 5,
       comment: 'We joined the sacred Dambadiva Buddhist pilgrimage with venerable monk guidance. The Sri Lankan rice & curry meals, comfortable AC bus, and wheelchair care for elders were deeply appreciated. Truly a meritorious journey.',
-      avatar: '/images/testimonials/customer-couple.jpg',
+      avatar: '/images/testimonials/manel-gamini.jpg',
       travelMonth: 'March 2026'
     }
   ];
@@ -291,7 +291,17 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
                   <p className="testimonial-body-text">"{t.comment}"</p>
 
                   <div className="testimonial-user-footer">
-                    <img src={t.avatar} alt={t.name} className="user-avatar-circle" loading="lazy" />
+                    {t.avatar ? (
+                      <img src={t.avatar} alt={t.name} className="user-avatar-circle" loading="lazy" />
+                    ) : (
+                      <div
+                        className="user-avatar-initials-circle"
+                        style={{ backgroundColor: t.avatarBg || '#1e40af' }}
+                        aria-hidden="true"
+                      >
+                        {t.initials || t.name.replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s+/i, '').slice(0, 2).toUpperCase()}
+                      </div>
+                    )}
                     <div className="user-info-text">
                       <h4 className="user-full-name">
                         {t.name}

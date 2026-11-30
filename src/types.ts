@@ -82,7 +82,9 @@ export interface Testimonial {
   name: string;
   city: string;
   destinationVisited: string;
-  avatar: string;
+  avatar?: string;
+  avatarBg?: string;
+  initials?: string;
   rating: number;
   comment: string;
   date?: string;

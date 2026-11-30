@@ -2790,7 +2790,7 @@ export const customerTestimonials: Testimonial[] = [
     name: 'Dr. Kasun & Dinithi Jayawardena',
     city: 'Kandy, Sri Lanka',
     destinationVisited: 'Bangkok (4D 3N) Dreamworld & Dinner Cruise',
-    avatar: '/images/testimonials/customer-couple.jpg',
+    avatar: '/images/testimonials/dr-kasun-dinithi.png',
     rating: 5,
     comment: 'Nationwide.lk arranged our dream family trip to Bangkok! The kids loved Dreamworld Snow Town and Safari World. The private transfers made traveling so relaxed and hassle-free.',
     date: 'February 2026'

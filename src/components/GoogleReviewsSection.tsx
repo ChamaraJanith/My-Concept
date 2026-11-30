@@ -29,6 +29,7 @@ interface GoogleReviewItem {
   name: string;
   avatarBg: string;
   initials: string;
+  avatar?: string;
   badge?: string;
   rating: number;
   timeAgo: string;
@@ -42,6 +43,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-1',
     name: 'Dr. Rohan Senanayake',
     initials: 'RS',
+    avatar: '/images/testimonials/dr-rohan-dilani.png',
     avatarBg: '#1e40af', // Deep Blue
     badge: 'Local Guide • 14 reviews',
     rating: 5,
@@ -54,6 +56,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-2',
     name: 'Chamodi Jayatilleke',
     initials: 'CJ',
+    avatar: '/images/testimonials/ashan-chamodi.jpg',
     avatarBg: '#be185d', // Rose
     badge: '8 reviews',
     rating: 5,
@@ -66,6 +69,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-3',
     name: 'Nalinda Perera & Family',
     initials: 'NP',
+    avatar: '/images/testimonials/nalinda-perera.png',
     avatarBg: '#047857', // Emerald
     badge: 'Local Guide • 22 reviews',
     rating: 5,
@@ -78,6 +82,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-4',
     name: 'Hiran Fernando',
     initials: 'HF',
+    avatar: '/images/testimonials/hiran-fernando.png',
     avatarBg: '#b45309', // Amber
     badge: 'Local Guide • 19 reviews',
     rating: 5,
@@ -90,6 +95,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-5',
     name: 'Kumudu Wickramasinghe',
     initials: 'KW',
+    avatar: '/images/testimonials/kumudu-suren.jpg',
     avatarBg: '#6d28d9', // Purple
     badge: '5 reviews',
     rating: 5,
@@ -102,6 +108,7 @@ const googleReviewsList: GoogleReviewItem[] = [
     id: 'g-rev-6',
     name: 'Manel & Gamini Dissanayake',
     initials: 'MD',
+    avatar: '/images/testimonials/manel-gamini.jpg',
     avatarBg: '#0f766e', // Teal
     badge: 'Local Guide • 11 reviews',
     rating: 5,
@@ -197,9 +204,13 @@ export const GoogleReviewsSection: React.FC = () => {
                 <div className="grev-header">
                   <div 
                     className="grev-avatar"
-                    style={{ backgroundColor: rev.avatarBg }}
+                    style={{ backgroundColor: rev.avatar ? 'transparent' : rev.avatarBg }}
                   >
-                    <span>{rev.initials}</span>
+                    {rev.avatar ? (
+                      <img src={rev.avatar} alt={rev.name} className="grev-avatar-photo" />
+                    ) : (
+                      <span>{rev.initials}</span>
+                    )}
                   </div>
 
                   <div className="grev-meta">
