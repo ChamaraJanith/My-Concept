@@ -166,7 +166,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: '4. Local Currency (IDR) & Card Usage Tips',
-        content: 'The official currency is the Indonesian Rupiah (IDR). Because bills are denominated in thousands and millions (e.g. 100,000 IDR is approximately 2,000 LKR), take your time familiarizing yourself with bank notes. Commercial banks in Sri Lanka rarely stock IDR in large volumes; the smartest method is to carry crisp US Dollars (USD) to convert at verified airport currency counters, or use a multi-currency debit card with low forex markup fees.'
+        content: 'The official currency is the Indonesian Rupiah (IDR). Because bills are denominated in thousands and millions (e.g. 100,000 IDR is approximately 2,000 LKR), take your time familiarizing yourself with bank notes. DFCC banks in Sri Lanka rarely stock IDR in large volumes; the smartest method is to carry crisp US Dollars (USD) to convert at verified airport currency counters, or use a multi-currency debit card with low forex markup fees.'
       }
     ],
     relatedPackageId: 'bali-4d3n-luxury',

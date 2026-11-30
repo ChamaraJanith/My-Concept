@@ -1,18 +1,18 @@
 import React, { useState } from 'react';
-import { 
-  ArrowLeft, 
-  Plane, 
-  FileCheck, 
-  Hotel, 
-  Compass, 
-  HeartHandshake, 
-  ShieldCheck, 
-  Briefcase, 
-  Sparkles, 
-  PhoneCall, 
-  CheckCircle2, 
-  ChevronDown, 
-  ChevronUp, 
+import {
+  ArrowLeft,
+  Plane,
+  FileCheck,
+  Hotel,
+  Compass,
+  HeartHandshake,
+  ShieldCheck,
+  Briefcase,
+  Sparkles,
+  PhoneCall,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   ArrowRight
 } from 'lucide-react';
 import { RevealOnScroll } from './RevealOnScroll';
@@ -159,7 +159,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
     },
     {
       q: 'Can I pay for my holiday in monthly credit card installments?',
-      a: 'Absolutely! We offer 0% interest installment plans up to 12, 24, or 36 months with leading Sri Lankan banks including Commercial Bank, Sampath Bank, HNB, Nations Trust Bank, DFCC Bank, and Seylan Bank.'
+      a: 'Absolutely! We offer 0% interest installment plans up to 12, 24, or 36 months with leading Sri Lankan banks including  DFCC Bank.'
     },
     {
       q: 'How early should I apply for my overseas visa?',
@@ -180,8 +180,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
       {/* 1. Subnav Bar */}
       <div className="page-subnav-bar">
         <div className="container subnav-inner">
-          <button 
-            type="button" 
+          <button
+            type="button"
             onClick={onBackToHome}
             className="back-to-home-btn"
           >
@@ -210,10 +210,10 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
                 End-to-End Travel Services Tailored for Sri Lankans
               </h1>
               <p className="page-lead-text">
-                From the moment you choose your destination until you touch down safely back in Colombo, 
+                From the moment you choose your destination until you touch down safely back in Colombo,
                 Nationwide.lk takes care of every single detail with zero hidden costs and 24/7 dedicated support.
               </p>
-              
+
               <div className="hero-cta-buttons-row">
                 <button type="button" onClick={onPlanTrip} className="btn-primary">
                   <PhoneCall size={16} />
@@ -234,10 +234,10 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
         <div className="container">
           <div className="services-detailed-grid">
             {detailedServices.map((service, index) => (
-              <RevealOnScroll 
-                key={service.title} 
-                animation="fade-up" 
-                delay={(index % 2) * 120} 
+              <RevealOnScroll
+                key={service.title}
+                animation="fade-up"
+                delay={(index % 2) * 120}
                 duration={700}
               >
                 <div className="service-detail-card">
@@ -247,7 +247,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
                   <h3 className="service-card-title">{service.title}</h3>
                   <span className="service-card-tagline">{service.tagline}</span>
                   <p className="service-card-desc">{service.description}</p>
-                  
+
                   <div className="service-benefits-list">
                     <span className="benefits-label">Key Highlights & Inclusions:</span>
                     {service.benefits.map((b, i) => (
@@ -258,8 +258,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
                     ))}
                   </div>
 
-                  <button 
-                    type="button" 
+                  <button
+                    type="button"
                     onClick={onPlanTrip}
                     className="service-card-action-link"
                   >
@@ -318,8 +318,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
             {faqs.map((faq, index) => {
               const isOpen = openFaqIndex === index;
               return (
-                <div 
-                  key={index} 
+                <div
+                  key={index}
                   className={`faq-accordion-item ${isOpen ? 'active' : ''}`}
                 >
                   <button

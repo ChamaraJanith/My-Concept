@@ -373,30 +373,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               </div>
             </div>
 
-            <div className="payment-grid-info">
-              <div className="payment-col-box">
-                <h4>Official Company Bank Account</h4>
-                <p className="bank-name"><strong>Commercial Bank of Ceylon PLC</strong></p>
-                <p className="bank-detail">Account Name: <strong>Nationwide Travels (Pvt) Ltd</strong></p>
-                <p className="bank-detail">Branch: <strong>Colombo Main Branch</strong></p>
-                <p className="bank-detail">Account Number: <strong>1000 293 849 101</strong></p>
-                <span className="bank-badge">Direct LKR & USD Deposits Accepted</span>
-              </div>
-
-              <div className="payment-col-box">
-                <h4>0% Bank Credit Card Installments</h4>
-                <p className="card-partners">
-                  Convert your holiday package into easy monthly payments up to <strong>12, 24, or 36 months</strong> with 0% interest:
-                </p>
-                <ul className="bank-partner-list">
-                  <li>✓ Commercial Bank (Credit Cards)</li>
-                  <li>✓ Sampath Bank (Credit Cards)</li>
-                  <li>✓ Hatton National Bank - HNB</li>
-                  <li>✓ Nations Trust Bank - American Express (Amex)</li>
-                  <li>✓ DFCC Bank (Credit Cards)</li>
-                  <li>✓ Seylan Bank & Standard Chartered</li>
-                </ul>
-              </div>
+            <div className="payment-col-box">
+              <h4>0% Bank Credit Card Installments</h4>
+              <p className="card-partners">
+                Convert your holiday package into easy monthly payments up to <strong>12, 24, or 36 months</strong> with 0% interest:
+              </p>
+              <ul className="bank-partner-list">
+                <li>✓ DFCC Bank (Credit Cards)</li>
+              </ul>
             </div>
           </div>
         </div>
