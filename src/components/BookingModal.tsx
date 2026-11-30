@@ -61,7 +61,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
 
     // Format professional, structured WhatsApp reservation message
     const lines = [
-      `🌟 *NEW TOUR RESERVATION - NATIONWIDE LANKA* 🌟`,
+      `🌟 *NEW TOUR RESERVATION - NATIONWIDE TRAVELS* 🌟`,
       ``,
       `🌴 *Tour:* ${pkg.name}`,
       `⏱️ *Duration:* ${pkg.nights} Nights / ${pkg.days} Days`,
@@ -314,7 +314,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
             <div className="success-actions-wrap">
               <a 
                 href={`https://wa.me/94716891891?text=${encodeURIComponent(
-                  `🌟 *TOUR RESERVATION - NATIONWIDE LANKA*\n\n🌴 *Tour:* ${pkg.name}\n👤 *Name:* ${fullName}\n📱 *WhatsApp:* ${phone}\n📅 *Date:* ${departureDate}\n👥 *Travelers:* ${paxCount} Pax\n✈️ *Flights:* ${includeFlights ? 'Yes' : 'Land only'}\n${notes ? `📝 *Notes:* ${notes}\n` : ''}🔖 *Ref:* #${bookingRef}`
+                  `🌟 *TOUR RESERVATION - NATIONWIDE TRAVELS*\n\n🌴 *Tour:* ${pkg.name}\n👤 *Name:* ${fullName}\n📱 *WhatsApp:* ${phone}\n📅 *Date:* ${departureDate}\n👥 *Travelers:* ${paxCount} Pax\n✈️ *Flights:* ${includeFlights ? 'Yes' : 'Land only'}\n${notes ? `📝 *Notes:* ${notes}\n` : ''}🔖 *Ref:* #${bookingRef}`
                 )}`}
                 target="_blank"
                 rel="noreferrer"

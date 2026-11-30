@@ -111,7 +111,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onSelectCountry }) =
                 </div>
 
                 <div className="working-hours-pill">
-                  <span>Open Mon–Sat: 8:30 AM – 7:30 PM</span>
+                  <span>Open Mon–Sat: 9:00 AM – 7:30 PM</span>
                 </div>
               </div>
             </div>

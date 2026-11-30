@@ -131,7 +131,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         <span className="divider-slash">/</span>
                         <a href="tel:0716891891" className="phone-link">071 689 1891</a>
                       </p>
-                      <span className="card-info-timing">Active 8:30 AM – 7:30 PM (Mon – Sat)</span>
+                      <span className="card-info-timing">Active 9:00 AM – 7:30 PM (Mon – Sat)</span>
                     </div>
                   </div>
 

@@ -227,7 +227,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                     />
                     <div className="ceo-title-overlay">
                       <span className="ceo-role-tag">CEO / MANAGING DIRECTOR</span>
-                      <h3 className="ceo-name">Yoshitha Jayanette</h3>
+                      <h3 className="ceo-name">Yoshitha Jayanetty</h3>
                       <p className="ceo-org">Nationwide Travels (Pvt) Ltd</p>
                     </div>
                   </div>
@@ -300,7 +300,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                   {/* Direct Action Buttons */}
                   <div className="ceo-action-row">
                     <a
-                      href="https://wa.me/94773142911?text=Hello%20Mr.%20Yoshitha%20Jayanette%2C%20I%20am%20contacting%20you%20via%20Nationwide.lk%20regarding%20a%20travel%20inquiry."
+                      href="https://wa.me/94773142911?text=Hello%20Mr.%20Yoshitha%20Jayanetty%2C%20I%20am%20contacting%20you%20via%20Nationwide.lk%20regarding%20a%20travel%20inquiry."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="ceo-whatsapp-btn"

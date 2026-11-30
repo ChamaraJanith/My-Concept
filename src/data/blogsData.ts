@@ -79,7 +79,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: 'Kavinda Fernando',
       role: 'Middle East Tour Director',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80'
+      avatar: 'https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=150&auto=format&fit=crop&q=80'
     },
     publishDate: '10 October 2026',
     readTime: '5 min read',
@@ -127,7 +127,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: 'Dilini Wickramasinghe',
       role: 'Leisure & Romantic Holidays Lead',
-      avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80'
+      avatar: 'https://images.unsplash.com/photo-1612791354759-328d6a1e0dbe?w=150&auto=format&fit=crop&q=80'
     },
     publishDate: '28 September 2026',
     readTime: '7 min read',
@@ -182,7 +182,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: 'Anthony Raj',
       role: 'Senior Pilgrimage Specialist',
-      avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80'
+      avatar: 'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=150&auto=format&fit=crop&q=80'
     },
     publishDate: '18 September 2026',
     readTime: '5 min read',
@@ -226,7 +226,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: 'Ruwan Jayawardena',
       role: 'Southeast Asia Operations Lead',
-      avatar: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=150&auto=format&fit=crop&q=80'
+      avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80'
     },
     publishDate: '30 August 2026',
     readTime: '4 min read',
@@ -270,7 +270,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: 'Sampath Alwis',
       role: 'Chief Finance Officer & Travel Advisory',
-      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80'
+      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=80'
     },
     publishDate: '14 August 2026',
     readTime: '5 min read',

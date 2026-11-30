@@ -65,7 +65,7 @@ export const ContactSection: React.FC = () => {
                     <p className="contact-item-value">
                       <a href="tel:+94112909010">+94 112 909 010</a> • <a href="tel:0716891891">071 689 1891</a>
                     </p>
-                    <span className="contact-item-sub">Active 8:30 AM – 7:30 PM (Mon-Sat)</span>
+                    <span className="contact-item-sub">Active 9:00 AM – 7:30 PM (Mon-Sat)</span>
                   </div>
                 </div>
 

@@ -50,7 +50,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'European Marvels (12D 11N)',
       rating: 5,
       comment: 'Our 12-day European holiday with Nationwide was simply flawless. Paris Eiffel Tower, the Swiss Alps Titlis snow point, Lake Como, and Venice Gondola ride were breathtaking. Their visa documentation support for Schengen was 100% thorough. Highly recommended!',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1673315849385-b638e906176d?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'September 2026'
     },
     {
@@ -60,7 +60,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Bali Romance & Nusa Penida (5D 4N)',
       rating: 5,
       comment: 'We booked our honeymoon package to Bali through Nationwide.lk. From candlelit dinners on Jimbaran beach to private pool villas and speedboat transfers to Nusa Penida, everything was organized to perfection. Thank you for making our honeymoon so memorable!',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'October 2026'
     },
     {
@@ -70,7 +70,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Dubai & Abu Dhabi Ferrari World (5D 4N)',
       rating: 5,
       comment: 'Traveling with two young kids and elderly parents can be stressful, but Nationwide made it effortless. The 4x4 desert safari BBQ, Burj Khalifa 124th floor visit, and Ferrari World tickets were seamless. Outstanding chauffeur and 24/7 WhatsApp care.',
-      avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'August 2026'
     },
     {
@@ -80,7 +80,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Kashmir Paradise & Dal Lake Houseboat',
       rating: 5,
       comment: 'Kashmir was on our bucket list for years. The deluxe houseboat on Dal Lake and the Gulmarg Gondola snow ride felt like heaven. The hot home-cooked meals and warm hospitality arranged by Nationwide made us feel completely safe and pampered.',
-      avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'July 2026'
     },
     {
@@ -90,7 +90,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Vietnam: Da Nang & Halong Bay (MICE)',
       rating: 5,
       comment: 'Nationwide managed our annual corporate incentive tour for 24 managers to Vietnam. Halong Bay cruise, Ba Na Hills Golden Hand bridge, and private gala dinner arrangements were world class. The tax invoicing and coordination were top notch.',
-      avatar: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'September 2026'
     },
     {
@@ -100,7 +100,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Sacred Dambadiva Pilgrimage (10D 9N)',
       rating: 5,
       comment: 'We joined the sacred Dambadiva Buddhist pilgrimage with venerable monk guidance. The Sri Lankan rice & curry meals, comfortable AC bus, and wheelchair care for elders were deeply appreciated. Truly a meritorious journey.',
-      avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80',
+      avatar: 'https://images.unsplash.com/photo-1783309239617-6996e41e400b?w=150&auto=format&fit=crop&q=80',
       travelMonth: 'March 2026'
     }
   ];
