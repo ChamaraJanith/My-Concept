@@ -222,7 +222,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                   <div className="ceo-image-container">
                     <img
                       src="/images/Yoshitha_Jayanette.jpg"
-                      alt="Yoshitha Jayanette - CEO / Managing Director, Nationwide Travels"
+                      alt="Yoshitha Jayanetty - CEO / Managing Director, Nationwide Travels"
                       className="ceo-photo"
                     />
                     <div className="ceo-title-overlay">
