@@ -10107,3 +10107,140 @@
     justify-content: center;
   }
 }
+
+
+/* Booking & Inquiry Dispatch Box (Direct routing to office/mobile hotlines) */
+.booking-dispatch-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 20px 0;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.dispatch-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.dispatch-numbers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  background: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.dispatch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+}
+
+.dispatch-row strong {
+  color: #334155;
+  font-weight: 700;
+}
+
+.dispatch-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dispatch-links a {
+  color: #0284c7;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dispatch-links a:hover {
+  color: #0369a1;
+  text-decoration: underline;
+}
+
+.dispatch-links span {
+  color: #94a3b8;
+}
+
+.dispatch-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-dispatch-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff !important;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(16, 185, 129, 0.28);
+  transition: all 0.2s ease;
+}
+
+.btn-dispatch-wa:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(16, 185, 129, 0.4);
+}
+
+.btn-dispatch-wa.secondary {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+}
+
+.btn-dispatch-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a !important;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-dispatch-call:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .dispatch-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+  .dispatch-action-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  .btn-dispatch-wa,
+  .btn-dispatch-call {
+    width: 100%;
+    justify-content: center;
+  }
+}

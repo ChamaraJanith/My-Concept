@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, MessageCircle, PhoneCall, Sparkles } from 'lucide-react';
 import { RevealOnScroll } from './RevealOnScroll';
 
 export const ContactSection: React.FC = () => {
@@ -12,8 +12,32 @@ export const ContactSection: React.FC = () => {
   });
   const [isSent, setIsSent] = useState(false);
 
+  const getWhatsAppMessage = () => {
+    const lines = [
+      `🌟 *NEW TRAVEL INQUIRY - NATIONWIDE TRAVELS* 🌟`,
+      ``,
+      `👤 *Traveler Name:* ${formData.name.trim()}`,
+      `📱 *Contact Phone:* ${formData.phone.trim()}`,
+      formData.email ? `📧 *Email:* ${formData.email.trim()}` : null,
+      `🌴 *Destination:* ${formData.destination}`,
+      formData.message ? `📝 *Preferences / Notes:* ${formData.message.trim()}` : null,
+      ``,
+      `_Hello Nationwide Travels, I submitted this travel inquiry on nationwide.lk and would like to confirm availability and quotation._`
+    ].filter(Boolean);
+    return encodeURIComponent(lines.join('\n'));
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formData.name.trim() || !formData.phone.trim()) {
+      alert('Please fill in your name and phone number.');
+      return;
+    }
+
+    const waText = getWhatsAppMessage();
+    const waUrl = `https://wa.me/94716891891?text=${waText}`;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+
     setIsSent(true);
   };
 
@@ -31,27 +55,43 @@ export const ContactSection: React.FC = () => {
               </p>
 
               <div className="contact-cards-stack">
+                {/* Phone (Office) */}
                 <div className="contact-item-card">
                   <div className="contact-item-icon">
                     <Phone size={22} />
                   </div>
                   <div>
-                    <h4 className="contact-item-title">Call Our Direct Hotlines</h4>
+                    <h4 className="contact-item-title">Phone (Office)</h4>
                     <p className="contact-item-value">
-                      <a href="tel:0112909010">0112 90 90 10</a> • <a href="tel:0716891891">0716 891 891</a>
+                      <a href="tel:+94112909010">+94 112 909 010</a> • <a href="tel:0716891891">071 689 1891</a>
                     </p>
-                    <span className="contact-item-sub">Lines active 8:30 AM – 7:30 PM (Mon-Sat)</span>
+                    <span className="contact-item-sub">Active 8:30 AM – 7:30 PM (Mon-Sat)</span>
                   </div>
                 </div>
 
+                {/* Phone (Mobile) */}
+                <div className="contact-item-card">
+                  <div className="contact-item-icon">
+                    <PhoneCall size={22} />
+                  </div>
+                  <div>
+                    <h4 className="contact-item-title">Phone (Mobile)</h4>
+                    <p className="contact-item-value">
+                      <a href="tel:0713283283">071 328 3283</a> • <a href="tel:0773142911">077 314 2911</a>
+                    </p>
+                    <span className="contact-item-sub">24/7 Mobile & WhatsApp Support</span>
+                  </div>
+                </div>
+
+                {/* Email Support */}
                 <div className="contact-item-card">
                   <div className="contact-item-icon">
                     <Mail size={22} />
                   </div>
                   <div>
-                    <h4 className="contact-item-title">Official Travel Inquiries</h4>
+                    <h4 className="contact-item-title">Email Inquiries</h4>
                     <p className="contact-item-value">
-                      <a href="mailto:travels@nationwide.lk">travels@nationwide.lk</a>
+                      <a href="mailto:travels@nationwide.lk">travels@nationwide.lk</a> • <a href="mailto:info@nationwidetrav.com">info@nationwidetrav.com</a>
                     </p>
                     <span className="contact-item-sub">Guaranteed reply within 2 business hours</span>
                   </div>
@@ -221,10 +261,66 @@ export const ContactSection: React.FC = () => {
                     <p>
                       Thank you <strong>{formData.name}</strong>. One of our destination specialists will call you on <strong>{formData.phone}</strong> shortly with custom itinerary details.
                     </p>
+
+                    {/* Routing Details Box */}
+                    <div className="booking-dispatch-card text-left mt-4 mb-4">
+                      <h5 className="dispatch-title">
+                        <Sparkles size={15} className="text-amber-500" />
+                        <span>Inquiry Dispatched to Nationwide Reservation Desks:</span>
+                      </h5>
+                      <div className="dispatch-numbers-list">
+                        <div className="dispatch-row">
+                          <strong>• Phone (Office):</strong>
+                          <div className="dispatch-links">
+                            <a href="tel:+94112909010">+94 112 909 010</a>
+                            <span>/</span>
+                            <a href="tel:0716891891">071 689 1891</a>
+                          </div>
+                        </div>
+                        <div className="dispatch-row">
+                          <strong>• Phone (Mobile):</strong>
+                          <div className="dispatch-links">
+                            <a href="tel:0713283283">071 328 3283</a>
+                            <span>/</span>
+                            <a href="tel:0773142911">077 314 2911</a>
+                          </div>
+                        </div>
+                        <div className="dispatch-row">
+                          <strong>• Email:</strong>
+                          <div className="dispatch-links">
+                            <a href="mailto:travels@nationwide.lk">travels@nationwide.lk</a>
+                            <span>/</span>
+                            <a href="mailto:info@nationwidetrav.com">info@nationwidetrav.com</a>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="dispatch-action-buttons">
+                        <a
+                          href={`https://wa.me/94716891891?text=${getWhatsAppMessage()}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn-dispatch-wa"
+                        >
+                          <MessageCircle size={15} />
+                          <span>WhatsApp (071 689 1891)</span>
+                        </a>
+                        <a
+                          href={`https://wa.me/94773142911?text=${getWhatsAppMessage()}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn-dispatch-wa secondary"
+                        >
+                          <MessageCircle size={15} />
+                          <span>WhatsApp (077 314 2911)</span>
+                        </a>
+                      </div>
+                    </div>
+
                     <button
                       type="button"
                       onClick={() => setIsSent(false)}
-                      className="btn-secondary mt-3"
+                      className="btn-secondary mt-2"
                     >
                       Submit Another Inquiry
                     </button>

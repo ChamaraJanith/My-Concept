@@ -89,13 +89,19 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onSelectCountry }) =
                   <div className="f-contact-line">
                     <Phone size={15} className="f-icon" />
                     <span>
-                      <a href="tel:0112909010">0112 90 90 10</a> / <a href="tel:0716891891">0716 891 891</a>
+                      Office: <a href="tel:+94112909010">+94 112 909 010</a> / <a href="tel:0716891891">071 689 1891</a>
+                    </span>
+                  </div>
+                  <div className="f-contact-line">
+                    <MessageCircle size={15} className="f-icon text-emerald-400" />
+                    <span>
+                      Mobile: <a href="tel:0713283283">071 328 3283</a> / <a href="tel:0773142911">077 314 2911</a>
                     </span>
                   </div>
                   <div className="f-contact-line">
                     <Mail size={15} className="f-icon" />
                     <span>
-                      <a href="mailto:travels@nationwide.lk">travels@nationwide.lk</a>
+                      <a href="mailto:travels@nationwide.lk">travels@nationwide.lk</a> / <a href="mailto:info@nationwidetrav.com">info@nationwidetrav.com</a>
                     </span>
                   </div>
                   <div className="f-contact-line">
