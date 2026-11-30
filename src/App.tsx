@@ -8,7 +8,7 @@ import { PromotionBanner } from './components/PromotionBanner';
 import { EuropeVisaFlightsSection } from './components/EuropeVisaFlightsSection';
 import { ServicesSection } from './components/ServicesSection';
 import { AboutSection } from './components/AboutSection';
-import { TestimonialsSection } from './components/TestimonialsSection';
+import { GoogleReviewsSection } from './components/GoogleReviewsSection';
 import { BlogsSection } from './components/BlogsSection';
 import { BlogArticleModal } from './components/BlogArticleModal';
 import { ContactSection } from './components/ContactSection';
@@ -295,8 +295,8 @@ export function App() {
             onContactClick={handlePlanTrip}
           />
 
-          {/* 8. Client Testimonials */}
-          <TestimonialsSection />
+          {/* 8. Official Google Reviews Section (External Link Navigation) */}
+          <GoogleReviewsSection />
 
           {/* 9. Travel Intelligence & Blogs Section */}
           <BlogsSection 

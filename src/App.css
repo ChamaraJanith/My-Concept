@@ -9668,3 +9668,438 @@
   from { opacity: 0; transform: scale(0.92); }
   to { opacity: 1; transform: scale(1); }
 }
+
+
+/* =============================================================
+   OFFICIAL GOOGLE REVIEWS SECTION (EXTERNAL LINK NAVIGATION)
+   ============================================================= */
+.google-reviews-section {
+  padding: 85px 0 95px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 40%, #f1f5f9 100%);
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.google-section-header {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto 48px;
+}
+
+.google-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #1e293b;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.google-section-title {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.25;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+
+.google-section-title .highlight-score {
+  background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #d97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline;
+}
+
+.google-section-subtitle {
+  font-size: 1.05rem;
+  color: #64748b;
+  line-height: 1.65;
+  max-width: 720px;
+  margin: 0 auto 32px;
+}
+
+/* Overall Score Ribbon */
+.google-score-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 22px 32px;
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.google-score-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.google-score-numbers {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.score-main-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.score-val {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.google-stars-row {
+  display: flex;
+  gap: 3px;
+}
+
+.star-google-gold {
+  color: #f59e0b;
+  fill: #f59e0b;
+}
+
+.score-based-on {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.google-score-divider {
+  width: 1px;
+  height: 48px;
+  background: #e2e8f0;
+}
+
+.google-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-google-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #1a73e8;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(26, 115, 232, 0.3);
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.btn-google-primary:hover {
+  background: #1557b0;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(26, 115, 232, 0.45);
+  color: #ffffff;
+}
+
+.btn-google-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #334155;
+  font-size: 0.86rem;
+  font-weight: 700;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-google-secondary:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+/* Reviews Grid */
+.google-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.google-review-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.google-review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.09);
+  border-color: #cbd5e1;
+}
+
+.grev-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.grev-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.grev-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.grev-name-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.grev-name {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.grev-verified-icon {
+  color: #1a73e8;
+  flex-shrink: 0;
+}
+
+.grev-guide-badge {
+  font-size: 0.72rem;
+  color: #64748b;
+  display: block;
+}
+
+.grev-logo-corner {
+  opacity: 0.9;
+  flex-shrink: 0;
+}
+
+.grev-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.grev-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.grev-time {
+  font-size: 0.74rem;
+  color: #94a3b8;
+}
+
+.grev-tour-tag {
+  background: #f8fafc;
+  border: 1px solid #edf2f7;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  color: #475569;
+  margin-bottom: 10px;
+  align-self: flex-start;
+}
+
+.grev-tour-tag strong {
+  color: #1e293b;
+}
+
+.grev-comment {
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.55;
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+
+.grev-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  margin-top: auto;
+}
+
+.grev-helpful {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.grev-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #1a73e8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.grev-view-link:hover {
+  color: #1557b0;
+  text-decoration: underline;
+}
+
+/* Bottom Banner */
+.google-bottom-banner {
+  background: linear-gradient(135deg, #091a32 0%, #0d2847 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 22px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.15);
+}
+
+.google-bottom-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.google-bottom-left strong {
+  font-size: 1.05rem;
+  color: #ffffff;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.google-bottom-left p {
+  font-size: 0.84rem;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.btn-google-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4285F4 0%, #1a73e8 100%);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px rgba(66, 133, 244, 0.4);
+  transition: all 0.25s ease;
+}
+
+.btn-google-banner:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(66, 133, 244, 0.55);
+  color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+  .google-reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .google-score-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+  }
+  .google-score-left {
+    flex-direction: column;
+  }
+  .google-score-numbers {
+    align-items: center;
+  }
+  .google-score-divider {
+    display: none;
+  }
+  .google-actions-group {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .google-bottom-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .google-bottom-left {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .google-reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  .google-section-title {
+    font-size: 1.8rem;
+  }
+  .google-actions-group {
+    flex-direction: column;
+  }
+  .btn-google-primary,
+  .btn-google-secondary,
+  .btn-google-banner {
+    width: 100%;
+    justify-content: center;
+  }
+}

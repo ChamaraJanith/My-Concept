@@ -9,10 +9,12 @@ import {
   ArrowRight, 
   Play, 
   MapPin, 
-  Calendar 
+  Calendar,
+  ExternalLink 
 } from 'lucide-react';
 import { RevealOnScroll } from './RevealOnScroll';
 import { customerTestimonials } from '../data/toursData';
+import { GoogleGLogo, GOOGLE_REVIEWS_URL } from './GoogleReviewsSection';
 
 interface TestimonialsPageProps {
   onBackToHome: () => void;
@@ -210,6 +212,18 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
 
               {/* Action Buttons */}
               <div className="hero-cta-buttons-row">
+                <a 
+                  href={GOOGLE_REVIEWS_URL} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="btn-google-primary"
+                  title="Read verified reviews on Google"
+                >
+                  <GoogleGLogo size={18} />
+                  <span>Read 180+ Reviews on Google</span>
+                  <ExternalLink size={15} />
+                </a>
+
                 <button 
                   type="button" 
                   onClick={() => setShowSubmitModal(true)} 
