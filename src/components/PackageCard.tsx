@@ -72,6 +72,13 @@ export const PackageCard: React.FC<PackageCardProps> = ({
 
       {/* Card Content Body */}
       <div className="package-body">
+        {/* Travel Period: Open Tag */}
+        <div className="package-travel-period-tag">
+          <span className="travel-period-dot"></span>
+          <Calendar size={12} className="travel-period-icon" />
+          <span className="travel-period-label">Travel Period: <strong className="travel-period-open">Open</strong></span>
+        </div>
+
         {/* Title */}
         <h3 
           className="package-title cursor-pointer hover:text-blue-600 transition-colors"
@@ -104,9 +111,7 @@ export const PackageCard: React.FC<PackageCardProps> = ({
                 <Sparkles size={14} className="price-request-sparkle" />
                 <span className="price-request-text">Price on Request</span>
               </div>
-              {pkg.travelDates && (
-                <span className="travel-validity-text">Travel: {pkg.travelDates}</span>
-              )}
+              <span className="travel-validity-text">Travel Period: Open</span>
             </div>
           ) : pkg.hasTiers && pkg.tier3StarLKR && pkg.tier4StarLKR ? (
             <div className="tiered-prices">

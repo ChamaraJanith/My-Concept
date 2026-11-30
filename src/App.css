@@ -1018,6 +1018,55 @@
   flex: 1;
 }
 
+/* Travel Period Badge (Above package title) */
+.package-travel-period-tag {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(22, 101, 52, 0.06);
+}
+
+.travel-period-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25);
+  animation: pulse-open 2s infinite ease-in-out;
+}
+
+@keyframes pulse-open {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.85); }
+}
+
+.travel-period-icon {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.travel-period-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.travel-period-open {
+  color: #15803d;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
 .package-title {
   font-size: 1.25rem;
   font-weight: 800;
@@ -1158,6 +1207,12 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+}
+
+.pill-badge-open {
+  background: rgba(16, 185, 129, 0.9) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
 }
 
 .modal-validity-note {

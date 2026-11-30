@@ -103,11 +103,9 @@ export const TourDetailsModal: React.FC<TourDetailsModalProps> = ({
                   From {formatPrice(pkg.basePriceLKR)} per person
                 </span>
               )}
-              {pkg.travelDates && (
-                <span className="pill-badge-gold">
-                  <Calendar size={13} /> Travel: {pkg.travelDates}
-                </span>
-              )}
+              <span className="pill-badge-gold pill-badge-open">
+                <Calendar size={13} /> Travel Period: <strong>Open</strong>
+              </span>
               {pkg.minPax && (
                 <span className="pill-badge-blue">
                   Min: {pkg.minPax} Pax
@@ -257,9 +255,7 @@ export const TourDetailsModal: React.FC<TourDetailsModalProps> = ({
               <span className="price-big-highlight">
                 {pkg.showPrice === false || !pkg.basePriceLKR ? 'Price on Request' : formatPrice(pkg.basePriceLKR)}
               </span>
-              {pkg.travelDates && (
-                <span className="modal-validity-note">Season: {pkg.travelDates} • Min {pkg.minPax || 2} Pax</span>
-              )}
+              <span className="modal-validity-note">Travel Period: Open • Min {pkg.minPax || 2} Pax</span>
             </div>
             <button
               type="button"
