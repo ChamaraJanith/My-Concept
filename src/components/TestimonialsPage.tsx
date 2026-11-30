@@ -1,16 +1,16 @@
 import React, { useState } from 'react';
-import { 
-  ArrowLeft, 
-  Star, 
-  Quote, 
-  CheckCircle, 
-  MessageSquare, 
-  Sparkles, 
-  ArrowRight, 
-  Play, 
-  MapPin, 
+import {
+  ArrowLeft,
+  Star,
+  Quote,
+  CheckCircle,
+  MessageSquare,
+  Sparkles,
+  ArrowRight,
+  Play,
+  MapPin,
   Calendar,
-  ExternalLink 
+  ExternalLink
 } from 'lucide-react';
 import { RevealOnScroll } from './RevealOnScroll';
 import { customerTestimonials } from '../data/toursData';
@@ -50,7 +50,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'European Marvels (12D 11N)',
       rating: 5,
       comment: 'Our 12-day European holiday with Nationwide was simply flawless. Paris Eiffel Tower, the Swiss Alps Titlis snow point, Lake Como, and Venice Gondola ride were breathtaking. Their visa documentation support for Schengen was 100% thorough. Highly recommended!',
-      avatar: 'https://images.unsplash.com/photo-1673315849385-b638e906176d?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-couple.jpg',
       travelMonth: 'September 2026'
     },
     {
@@ -60,7 +60,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Bali Romance & Nusa Penida (5D 4N)',
       rating: 5,
       comment: 'We booked our honeymoon package to Bali through Nationwide.lk. From candlelit dinners on Jimbaran beach to private pool villas and speedboat transfers to Nusa Penida, everything was organized to perfection. Thank you for making our honeymoon so memorable!',
-      avatar: 'https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-couple.jpg',
       travelMonth: 'October 2026'
     },
     {
@@ -70,7 +70,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Dubai & Abu Dhabi Ferrari World (5D 4N)',
       rating: 5,
       comment: 'Traveling with two young kids and elderly parents can be stressful, but Nationwide made it effortless. The 4x4 desert safari BBQ, Burj Khalifa 124th floor visit, and Ferrari World tickets were seamless. Outstanding chauffeur and 24/7 WhatsApp care.',
-      avatar: 'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-man.jpg',
       travelMonth: 'August 2026'
     },
     {
@@ -80,7 +80,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Kashmir Paradise & Dal Lake Houseboat',
       rating: 5,
       comment: 'Kashmir was on our bucket list for years. The deluxe houseboat on Dal Lake and the Gulmarg Gondola snow ride felt like heaven. The hot home-cooked meals and warm hospitality arranged by Nationwide made us feel completely safe and pampered.',
-      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-woman.jpg',
       travelMonth: 'July 2026'
     },
     {
@@ -90,7 +90,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Vietnam: Da Nang & Halong Bay (MICE)',
       rating: 5,
       comment: 'Nationwide managed our annual corporate incentive tour for 24 managers to Vietnam. Halong Bay cruise, Ba Na Hills Golden Hand bridge, and private gala dinner arrangements were world class. The tax invoicing and coordination were top notch.',
-      avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-man.jpg',
       travelMonth: 'September 2026'
     },
     {
@@ -100,7 +100,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       destinationVisited: 'Sacred Dambadiva Pilgrimage (10D 9N)',
       rating: 5,
       comment: 'We joined the sacred Dambadiva Buddhist pilgrimage with venerable monk guidance. The Sri Lankan rice & curry meals, comfortable AC bus, and wheelchair care for elders were deeply appreciated. Truly a meritorious journey.',
-      avatar: 'https://images.unsplash.com/photo-1783309239617-6996e41e400b?w=150&auto=format&fit=crop&q=80',
+      avatar: '/images/testimonials/customer-couple.jpg',
       travelMonth: 'March 2026'
     }
   ];
@@ -148,8 +148,8 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       {/* 1. Subnav Bar */}
       <div className="page-subnav-bar">
         <div className="container subnav-inner">
-          <button 
-            type="button" 
+          <button
+            type="button"
             onClick={onBackToHome}
             className="back-to-home-btn"
           >
@@ -178,7 +178,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
                 Trusted by Over 15,000 Sri Lankan Travelers
               </h1>
               <p className="page-lead-text">
-                Real stories and heartfelt reviews from families, newly married couples, pilgrims, and corporate groups who have 
+                Real stories and heartfelt reviews from families, newly married couples, pilgrims, and corporate groups who have
                 experienced the world with Nationwide.lk.
               </p>
 
@@ -212,10 +212,10 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
 
               {/* Action Buttons */}
               <div className="hero-cta-buttons-row">
-                <a 
-                  href={GOOGLE_REVIEWS_URL} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+                <a
+                  href={GOOGLE_REVIEWS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-google-primary"
                   title="Read verified reviews on Google"
                 >
@@ -224,9 +224,9 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
                   <ExternalLink size={15} />
                 </a>
 
-                <button 
-                  type="button" 
-                  onClick={() => setShowSubmitModal(true)} 
+                <button
+                  type="button"
+                  onClick={() => setShowSubmitModal(true)}
                   className="btn-primary"
                 >
                   <MessageSquare size={16} />
@@ -265,15 +265,15 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
         <div className="container">
           <div className="testimonials-cards-grid">
             {filteredReviews.map((t, index) => (
-              <RevealOnScroll 
-                key={t.id} 
-                animation="fade-up" 
-                delay={(index % 3) * 100} 
+              <RevealOnScroll
+                key={t.id}
+                animation="fade-up"
+                delay={(index % 3) * 100}
                 duration={650}
               >
                 <div className="testimonial-card-page">
                   <Quote className="quote-watermark" size={42} />
-                  
+
                   <div className="card-top-stars-row">
                     <div className="stars-cluster">
                       {[...Array(t.rating)].map((_, i) => (
@@ -318,22 +318,22 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
               <span className="section-pretitle text-amber-400">WATCH REAL CLIENT JOURNEYS</span>
               <h3>Experience the Excitement of Nationwide Tours in 4K</h3>
               <p>
-                Watch our travelers take in the view from the 124th floor of Burj Khalifa, explore Genting Awana cable car, 
+                Watch our travelers take in the view from the 124th floor of Burj Khalifa, explore Genting Awana cable car,
                 and enjoy Coral Island speedboats in Pattaya.
               </p>
               {onOpenPromoVideo && (
                 <div className="video-buttons-row">
-                  <button 
-                    type="button" 
-                    onClick={() => onOpenPromoVideo('dubai')} 
+                  <button
+                    type="button"
+                    onClick={() => onOpenPromoVideo('dubai')}
                     className="btn-primary"
                   >
                     <Play size={16} />
                     <span>Watch Dubai 4K Video Tour</span>
                   </button>
-                  <button 
-                    type="button" 
-                    onClick={() => onOpenPromoVideo('velankanni')} 
+                  <button
+                    type="button"
+                    onClick={() => onOpenPromoVideo('velankanni')}
                     className="btn-secondary-white"
                   >
                     <Play size={16} />
@@ -350,9 +350,9 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
       {showSubmitModal && (
         <div className="modal-backdrop" onClick={() => setShowSubmitModal(false)}>
           <div className="modal-container review-submit-box" onClick={(e) => e.stopPropagation()}>
-            <button 
-              type="button" 
-              onClick={() => setShowSubmitModal(false)} 
+            <button
+              type="button"
+              onClick={() => setShowSubmitModal(false)}
               className="modal-close-btn"
             >
               ✕
@@ -368,30 +368,30 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
 
                 <div className="form-group-field">
                   <label>Your Full Name *</label>
-                  <input 
-                    type="text" 
-                    placeholder="e.g. Kasun & Dinithi Jayawardena" 
-                    value={reviewerName} 
-                    onChange={(e) => setReviewerName(e.target.value)} 
-                    required 
+                  <input
+                    type="text"
+                    placeholder="e.g. Kasun & Dinithi Jayawardena"
+                    value={reviewerName}
+                    onChange={(e) => setReviewerName(e.target.value)}
+                    required
                   />
                 </div>
 
                 <div className="form-row-duo">
                   <div className="form-group-field">
                     <label>Your City in Sri Lanka *</label>
-                    <input 
-                      type="text" 
-                      placeholder="e.g. Colombo, Kandy, Galle" 
-                      value={reviewerCity} 
-                      onChange={(e) => setReviewerCity(e.target.value)} 
-                      required 
+                    <input
+                      type="text"
+                      placeholder="e.g. Colombo, Kandy, Galle"
+                      value={reviewerCity}
+                      onChange={(e) => setReviewerCity(e.target.value)}
+                      required
                     />
                   </div>
                   <div className="form-group-field">
                     <label>Destination Visited *</label>
-                    <select 
-                      value={reviewerTour} 
+                    <select
+                      value={reviewerTour}
                       onChange={(e) => setReviewerTour(e.target.value)}
                     >
                       <option value="Bangkok & Pattaya (4D 3N)">Bangkok & Pattaya</option>
@@ -425,8 +425,8 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
 
                 <div className="form-group-field">
                   <label>Your Review / Experience *</label>
-                  <textarea 
-                    rows={4} 
+                  <textarea
+                    rows={4}
                     placeholder="Tell us about the hotel, chauffeur service, food, sights, or tour coordination..."
                     value={reviewerComment}
                     onChange={(e) => setReviewerComment(e.target.value)}

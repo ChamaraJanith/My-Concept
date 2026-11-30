@@ -2780,7 +2780,7 @@ export const customerTestimonials: Testimonial[] = [
     name: 'Pradeep & Shamila Wickrematunge',
     city: 'Colombo 07, Sri Lanka',
     destinationVisited: 'Bangkok & Pattaya Grand Tour (5D 4N)',
-    avatar: 'https://images.unsplash.com/photo-1673315849385-b638e906176d?auto=format&fit=crop&w=150&q=80',
+    avatar: '/images/testimonials/customer-couple.jpg',
     rating: 5,
     comment: 'Our family tour with Nationwide Travels to Bangkok and Pattaya was beyond expectations! The private car transfers, Safari World experience, and Coral Island boat trip were organized seamlessly. Best travel agency in Colombo!',
     date: 'April 2026'
@@ -2790,7 +2790,7 @@ export const customerTestimonials: Testimonial[] = [
     name: 'Dr. Kasun & Dinithi Jayawardena',
     city: 'Kandy, Sri Lanka',
     destinationVisited: 'Bangkok (4D 3N) Dreamworld & Dinner Cruise',
-    avatar: 'https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=150&q=80',
+    avatar: '/images/testimonials/customer-couple.jpg',
     rating: 5,
     comment: 'Nationwide.lk arranged our dream family trip to Bangkok! The kids loved Dreamworld Snow Town and Safari World. The private transfers made traveling so relaxed and hassle-free.',
     date: 'February 2026'
@@ -2800,7 +2800,7 @@ export const customerTestimonials: Testimonial[] = [
     name: 'Rohan Wickramasinghe',
     city: 'Kurunegala, Sri Lanka',
     destinationVisited: 'Bangkok Pattaya (7D 6N) Ultimate Holiday',
-    avatar: 'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=150&q=80',
+    avatar: '/images/testimonials/customer-man.jpg',
     rating: 5,
     comment: 'Everything was on schedule: Coral Island speedboat, Tiger Park, Sanctuary of Truth, and Safari World. P.J. Watergate and Golden Beach hotels were very convenient. 10/10 service!',
     date: 'January 2026'
@@ -2810,7 +2810,7 @@ export const customerTestimonials: Testimonial[] = [
     name: 'Sachini Perera',
     city: 'Galle, Sri Lanka',
     destinationVisited: 'Bangkok Extra Tour (6D 5N)',
-    avatar: 'https://images.unsplash.com/photo-1612791354759-328d6a1e0dbe?auto=format&fit=crop&w=150&q=80',
+    avatar: '/images/testimonials/customer-woman.jpg',
     rating: 5,
     comment: 'Ocean World at Siam Paragon and Madame Tussauds were incredible! Nationwide team answered all our questions immediately. Truly a 5-star travel agency experience.',
     date: 'March 2026'
