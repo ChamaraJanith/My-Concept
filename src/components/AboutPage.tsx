@@ -495,7 +495,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
       <section className="about-bottom-cta">
         <div className="container">
           <div className="about-cta-card">
-            <h3>Start Planning Your Next Journey with Confidence</h3>
+            <h3 className="about-cta-title">Start Planning Your Next Journey with Confidence</h3>
             <p>
               Join over 15,000 delighted Sri Lankan travelers who trust Nationwide.lk for their international holidays.
             </p>

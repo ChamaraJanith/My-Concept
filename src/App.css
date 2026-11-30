@@ -7579,6 +7579,7 @@
 }
 
 .cta-content-col h3 {
+  color: #ffffff !important;
   font-size: 1.65rem;
   font-weight: 800;
   margin-bottom: 10px;
@@ -7875,10 +7876,13 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
-.about-cta-card h3 {
-  font-size: 1.8rem;
+.about-cta-card h3,
+.about-cta-title {
+  color: #ffffff !important;
+  font-size: 2rem;
   font-weight: 800;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+  line-height: 1.25;
 }
 
 .about-cta-card p {
